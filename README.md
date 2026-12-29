@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7aa2f7&height=200&section=header&text=Lucas%20Gonçalves%20Silva&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20%26%20Mobile%20Developer&descAlignY=56&descSize=18" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7aa2f7&height=200&section=header&text=Lucas%20Gonçalves%20Silva&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20de%20Software&descAlignY=56&descSize=18" alt="Header" />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ```kotlin
 object Lucas {
-    val role      = "Desenvolvedor Full-stack & Mobile"
+    val role      = "Desenvolvedor de Software"
     val mobile    = listOf("Flutter", "Dart", "Kotlin", "Android Auto", "Wear OS")
     val backend   = listOf("Java", "Spring Boot", "Node.js", "PostgreSQL")
     val frontend  = listOf("React", "TypeScript", "Vite")
@@ -30,11 +30,6 @@ object Lucas {
     val gosto     = listOf("Apps que conversam com hardware", "UX limpa", "Código bem testado")
 }
 ```
-
-- 🔭 Hoje trabalho em projetos **ponta a ponta**: API em Spring Boot, dashboard em React e app em Flutter, tudo no mesmo produto.
-- 📱 Explorando **Android nativo** (Kotlin, Bluetooth HID, Android Auto e Wear OS).
-- 🌐 Gosto de ferramentas que rodam **100% no navegador**, sem servidor.
-- 🌱 Sempre aprendendo: arquitetura, testes e boas práticas de UI.
 
 ## 🛠️ Tecnologias
 
@@ -49,38 +44,38 @@ object Lucas {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/lgs8Lucas/GitHow"><b>📦 GitHow</b></a><br/>
-      <sub>Site para aprender HTML, CSS e JavaScript de forma fácil e intuitiva.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" />
+      <b>🎮 Ctrlo</b> <sub><code>🔒 em desenvolvimento</code></sub><br/>
+      <sub>Seu celular e relógio viram mouse, teclado e controle de jogo para qualquer tela, via Bluetooth ou Wi‑Fi.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/Wear_OS-4285F4?style=flat-square&logo=wearos&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/lgs8Lucas/reactblog"><b>📦 reactblog</b></a><br/>
-      <sub>Blog em React + Vite, publicado na Vercel.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+      <a href="https://github.com/lgs8Lucas/filemorph"><b>🔁 FileMorph</b></a> <sub><code>🌐 open source</code></sub><br/>
+      <sub>Conversor de arquivos 100% no navegador: PDF para EPUB, DOCX, HTML, Markdown, TXT e imagens. Nada sai do seu computador.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/lgs8Lucas/ecoDrive"><b>📦 ecoDrive</b></a><br/>
-      <sub>App de direção ecológica: lê dados do veículo via OBD-II e pontua o motorista.</sub><br/><br/>
+      <b>🚗 AnyPlay</b> <sub><code>🔒 em desenvolvimento</code></sub><br/>
+      <sub>Player de mídia para Android Auto que toca músicas do celular e do Google Drive.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/Android_Auto-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/Google_Drive-4285F4?style=flat-square&logo=googledrive&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <b>💰 Nummo</b> <sub><code>🔒 em desenvolvimento</code></sub><br/>
+      <sub>Controle de gastos pessoal com API, dashboard web e app mobile no mesmo produto.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lgs8Lucas/ecoDrive"><b>🌱 ecoDrive</b></a> <sub><code>🌐 open source</code></sub><br/>
+      <sub>App de direção ecológica: lê dados do veículo via OBD‑II e pontua o motorista.</sub><br/><br/>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/lgs8Lucas/Literalura-Challenge"><b>📦 Literalura-Challenge</b></a><br/>
-      <sub>Catálogo de livros em Java consumindo a API Gutendex.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lgs8Lucas/DooAraras"><b>📦 DooAraras</b></a><br/>
-      <sub>Plataforma de doações para a comunidade de Araras.</sub><br/><br/>
+      <a href="https://github.com/lgs8Lucas/DooAraras"><b>🤝 DooAraras</b></a> <sub><code>🌐 open source</code></sub><br/>
+      <sub>Plataforma de doações que conecta doadores à comunidade de Araras.</sub><br/><br/>
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lgs8Lucas/Fipe-Search"><b>📦 Fipe-Search</b></a><br/>
-      <sub>Consulta de preços de veículos na Tabela FIPE.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" />
     </td>
   </tr>
 </table>
